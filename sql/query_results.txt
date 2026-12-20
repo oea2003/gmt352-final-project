@@ -1,0 +1,43 @@
+Q1 (Analyst, SDG 11.6.2): mean PM2.5 per district vs the WHO 2021 annual guideline (5 ug/m3); districts with >=3 stations only
+  district | n_stations | mean_pm25 | x_who_annual
+  Etimesgut | 27 | 36.6 | 7.3
+  Mamak | 16 | 36.5 | 7.3
+  Sincan | 9 | 36.1 | 7.2
+  Keçiören | 29 | 35.6 | 7.1
+  Yenimahalle | 30 | 34.9 | 7.0
+
+Q2 (SDG 11.6.2, population-weighted exposure): population-weighted mean PM2.5 over neighbourhoods with data,
+  pop_weighted_pm25 | pct_population_covered
+  35.43 | 56.1
+
+Q3 (Municipal officer): open severe alerts with location, highest first
+  alert_id | station | district | code | value | created_at
+  472 | LCS-038 | Etimesgut | PM2.5 | 77.4 | 2026-11-25 06:00:00
+  403 | LCS-033 | Mamak | PM2.5 | 76.8 | 2026-12-03 06:00:00
+  3765 | LCS-211 | Çankaya | PM2.5 | 65.6 | 2026-11-27 06:00:00
+  340 | LCS-030 | Altındağ | PM2.5 | 64.9 | 2026-11-26 18:00:00
+  3435 | LCS-198 | Sincan | PM2.5 | 64.0 | 2026-11-26 06:00:00
+
+Q4 (Researcher): low-cost vs official PM2.5 in the SAME neighbourhood (paired comparison, calibration need)
+  n_neighborhoods | lowcost_mean | official_mean | mean_bias | bias_pct
+  10 | 36.1 | 28.8 | 7.3 | 25.3
+
+Q5 (Analyst): PM2.5 by land-use type
+  land_use | n_obs | mean_pm25
+  industrial | 1088 | 43.1
+  commercial | 1794 | 37.4
+  residential | 5333 | 35.4
+  mixed | 1424 | 32.3
+  green | 739 | 22.7
+
+Q6 (Citizen reports vs sensors): neighbourhoods with >=3 verified reports but no active station (coverage gaps)
+  name | district | verified_reports
+  Mamak Mah. 132 | Mamak | 5
+  Etimesgut Mah. 049 | Etimesgut | 3
+  Gölbaşı Mah. 172 | Gölbaşı | 3
+  Gölbaşı Mah. 186 | Gölbaşı | 3
+  Polatlı Mah. 032 | Polatlı | 3
+
+Q7 (Maintenance): active sensors whose last calibration is more than 180 days before the latest measurement date
+  overdue_sensors
+  250
